@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.21
+
+- Prompt Pick, Character: after you type a Name and Source under New and pick, that character stays selected in Pick existing, and its row numbers show right away. Before this, the New fields cleared and you had to search Pick existing to find the character.
+- While you type under New, a line shows the rows already logged if that Name - Source exists.
+
 ## 1.1.20
 
 - Settings, Others has Show Prompt Pick tab and Show Prompt Log tab. Both stay on until you turn one off. The choice is saved on this PC and restored the next time Prompt Picker opens.
