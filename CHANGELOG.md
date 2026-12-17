@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.22
+
+- Prompt Pick is faster: Pick, Copy, Undo, Redo and changing Level no longer rebuild the hidden Prompt Log tab or look up every log row one by one, so they respond several times quicker when you have many prompts and log rows.
+- Prompt Pick, Edit: the edit form now has Name, Level and a Delete button, the same as on Prompts Data. Delete asks first, and Undo on Prompts Data brings the prompt back with its number and log rows.
+
 ## 1.1.21
 
 - Prompt Pick, Character: after you type a Name and Source under New and pick, that character stays selected in Pick existing, and its row numbers show right away. Before this, the New fields cleared and you had to search Pick existing to find the character.
